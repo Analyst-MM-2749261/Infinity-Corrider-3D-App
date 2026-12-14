@@ -8,6 +8,7 @@ HTMLファイル1枚（約13.7MB）で動き、外部ファイルの読み込み
 - **デモ**：https://analyst-mm-2749261.github.io/Infinity-Corrider-3D-App/
 - **動画**：https://youtu.be/xE0PnzXJgpQ
 - **解説記事（Zenn）**：https://zenn.dev/hajimeteradio3/articles/1506ff27f6a11a
+- **紹介（note）**：https://note.com/hajimeteradio3/n/na8684f3d50b5
 - [YOUTRUST](https://youtrust.jp/users/hiromichi50074684ds)
 - [Wantedly](https://www.wantedly.com/id/uzjpctkmwgofnvyq)
 
