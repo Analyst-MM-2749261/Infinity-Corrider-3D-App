@@ -49,13 +49,6 @@ HTMLファイル1枚（約13.7MB）で動き、外部ファイルの読み込み
 - **ブラウザで開く**：上のデモのURLを開きます。
 - **手元で開く**：`index.html` をダウンロードし、ブラウザで開きます。サーバーは不要です。
 
-## GitHub Pages での公開手順
-
-1. このリポジトリの **Settings** → **Pages** を開きます。
-2. **Build and deployment** の **Source** で **Deploy from a branch** を選びます。
-3. **Branch** で `main`、フォルダで `/ (root)` を選び、**Save** を押します。
-4. 数分後、`https://analyst-mm-2749261.github.io/<REPO_NAME>/` で公開されます。
-
 ## 制作について
 
 このアプリは、AI（OpenAI Codex）を使って制作しました。Blenderでの3Dモデルの作成、アプリ用のデータ形式への変換、アプリ本体のコードは、すべてCodexが担当しています。
