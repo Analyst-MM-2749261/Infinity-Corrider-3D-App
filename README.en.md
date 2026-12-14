@@ -49,13 +49,6 @@ It runs from a single HTML file (about 13.7 MB) and loads no external files or n
 - **In the browser**: open the demo URL above.
 - **Locally**: download `index.html` and open it in your browser. No server is required.
 
-## Publishing with GitHub Pages
-
-1. Open **Settings** → **Pages** in this repository.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select the `main` branch and the `/ (root)` folder, then click **Save**.
-4. After a few minutes, the app is available at `https://analyst-mm-2749261.github.io/<REPO_NAME>/`.
-
 ## About the production
 
 This app was made with AI (OpenAI Codex). Codex created the 3D model in Blender, converted it into the app's data format, and wrote all of the app's code.
