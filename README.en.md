@@ -5,7 +5,7 @@
 A 3D web app for viewing and flying through an endless space of Japanese-style architecture, stretching in every direction, right in your browser.
 It runs from a single HTML file (about 13.7 MB) and loads no external files or network resources.
 
-- **Demo**: https://analyst-mm-2749261.github.io/<REPO_NAME>/
+- **Demo**: https://analyst-mm-2749261.github.io/Infinity-Corrider-3D-App/
 - **Video**: https://youtu.be/xE0PnzXJgpQ
 - **Technical write-up (Zenn, Japanese)**: https://zenn.dev/hajimeteradio3/articles/1506ff27f6a11a
 
