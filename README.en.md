@@ -8,6 +8,7 @@ It runs from a single HTML file (about 13.7 MB) and loads no external files or n
 - **Demo**: https://analyst-mm-2749261.github.io/Infinity-Corrider-3D-App/
 - **Video**: https://youtu.be/xE0PnzXJgpQ
 - **Technical write-up (Zenn, Japanese)**: https://zenn.dev/hajimeteradio3/articles/1506ff27f6a11a
+- **Introducing（note, Japanese）**：https://note.com/hajimeteradio3/n/na8684f3d50b5
 - [YOUTRUST](https://youtrust.jp/users/hiromichi50074684ds)
 - [Wantedly](https://www.wantedly.com/id/uzjpctkmwgofnvyq)
 
