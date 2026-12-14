@@ -7,7 +7,7 @@ It runs from a single HTML file (about 13.7 MB) and loads no external files or n
 
 - **Demo**: https://analyst-mm-2749261.github.io/<REPO_NAME>/
 - **Video**: https://youtu.be/xE0PnzXJgpQ
-- **Technical write-up (Zenn, Japanese)**: <ZENN_ARTICLE_URL>
+- **Technical write-up (Zenn, Japanese)**: https://zenn.dev/hajimeteradio3/articles/1506ff27f6a11a
 
 ## Three models
 
