@@ -5,7 +5,7 @@
 和風建築が上下左右に果てしなく連なる空間を、ブラウザだけで眺めたり飛び回ったりできる3Dアプリです。
 HTMLファイル1枚（約13.7MB）で動き、外部ファイルの読み込みや通信は行いません。
 
-- **デモ**：https://analyst-mm-2749261.github.io/<REPO_NAME>/
+- **デモ**：https://analyst-mm-2749261.github.io/Infinity-Corrider-3D-App/
 - **動画**：https://youtu.be/xE0PnzXJgpQ
 - **解説記事（Zenn）**：https://zenn.dev/hajimeteradio3/articles/1506ff27f6a11a
 
